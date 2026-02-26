@@ -1,0 +1,3 @@
+pin-depends: [
+  ["code-mirror.dev" "git+https://github.com/patricoferris/jsoo-code-mirror#416b964f7348604a7c4586e350d237632ef1dc2a"]
+]

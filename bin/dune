@@ -1,0 +1,4 @@
+(executable
+ (public_name codemirror-pin)
+ (name main)
+ (libraries code-mirror))
